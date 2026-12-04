@@ -7,15 +7,3 @@ proxies:
   sni: w2y31bt.codyone.ru
   tls: false
   type: hysteria2
-- client-fingerprint: firefox
-  name: '🇪🇪 爱沙尼亚 | EST #1'
-  network: xhttp
-  port: 443
-  server: 107.150.93.52
-  servername: 30b206c7.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-  xhttp-opts:
-    path: /

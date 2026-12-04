@@ -45,3 +45,54 @@ proxies:
     headers:
       Host: bywxdhirqkjj8xaz.v.3dns.vip
     path: /ws-vmess
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #5'
+  network: ws
+  port: 16622
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #6'
+  network: ws
+  port: 16632
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #7'
+  network: ws
+  port: 16622
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
