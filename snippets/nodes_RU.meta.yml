@@ -19,8 +19,7 @@ proxies:
 - alpn:
   - h2
   client-fingerprint: chrome
-  encryption: none
-  name: 🇷🇺RU_1|3.3MB/s
+  name: '🇷🇺 俄罗斯 | RUS #2'
   network: xhttp
   port: 443
   server: ru1.meowcat.me
@@ -33,4 +32,3 @@ proxies:
     host: ru1.meowcat.me
     mode: auto
     path: /3d1dff6cb6b2
-  xudp: true

@@ -1,5 +1,5 @@
 proxies:
-- name: '@OutlineReleasedKey #3'
+- name: '@OutlineReleasedKey #1'
   password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
   port: 443
   server: 94.183.170.54
@@ -7,3 +7,17 @@ proxies:
   sni: w2y31bt.codyone.ru
   tls: false
   type: hysteria2
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ajv
+  name: 🇪🇪EE_1|1.0MB/s
+  network: grpc
+  password: dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w
+  port: 443
+  server: 31.77.138.33
+  skip-cert-verify: false
+  sni: fl.global-cdn.org
+  type: trojan
+  udp: true
