@@ -84,7 +84,30 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
-- name: 🇫🇷 法国 | FRA 2
+- name: 🇫🇷[www.v2nodes.com] trojan-FR-...
+  password: 5GLNLmNZFM
+  port: 2083
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: '🇫🇷 法国 | FRA #2'
+  network: xhttp
+  port: 443
+  server: api.ferrin.uk
+  servername: 96c7d0b7.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  xhttp-opts:
+    host: api.ferrin.uk
+    mode: stream-one
+    path: /fr
+- name: 🇫🇷 法国 | FRA 3
   password: dongtaiwang.com
   port: 23550
   server: ip5.934618.xyz
@@ -92,33 +115,6 @@ proxies:
   sni: ip5.934618.xyz
   type: anytls
   udp: true
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇫🇷FR_3|1.1MB/s
-  network: xhttp
-  port: 443
-  server: 45.67.215.217
-  servername: mama544.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 151c6952-3285-4e29-9c8f-88e4c9b8eb5b
-  xhttp-opts:
-    host: mama544.baklajann.ru
-    mode: auto
-    path: /
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-keep-alive-period: 0
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-      max-concurrency: '0'
-      max-connections: '4'
-  xudp: true
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
