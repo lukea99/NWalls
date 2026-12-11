@@ -42,11 +42,3 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN 2
-  password: 340a6bc7-e0e3-48fe-848d-efe614fd3cc5
-  port: 443
-  server: photo.lovehk.xyz
-  skip-cert-verify: true
-  sni: photo.lovehk.xyz
-  type: anytls
-  udp: true
