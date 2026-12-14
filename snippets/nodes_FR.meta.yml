@@ -49,7 +49,7 @@ proxies:
   type: ss
 - alpn:
   - http/1.1
-  name: 🇫🇷[www.v2nodes.com] trojan-FR-...
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -61,14 +61,6 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: 🇫🇷 法国 | FRA
-  password: dongtaiwang.com
-  port: 36650
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
-  udp: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -83,6 +75,24 @@ proxies:
   type: hysteria
   udp: true
   up: 11
+- name: 🇫🇷 法国 | FRA 3
+  password: dongtaiwang.com
+  port: 36650
+  server: ip5.934618.xyz
+  skip-cert-verify: true
+  sni: ip5.934618.xyz
+  type: anytls
+  udp: true
+- name: '🇫🇷 法国 | FRA #1'
+  network: tcp
+  port: 29498
+  server: 104.252.89.227
+  tls: false
+  type: vless
+  udp: true
+  uuid: 2bc12f3e-bfa4-44f5-819c-dffb0c678400
+  ws-opts:
+    path: /
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
