@@ -37,7 +37,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN
+  name: 🇹🇼 台湾|@ripaojiedian
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -54,23 +54,25 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  name: '🇹🇼 🇨🇳 台湾 | TWN #1'
-  network: ws
-  port: 443
-  server: 35.236.165.92
-  servername: senflarelink-node-muy1en.pages.dev
-  tls: true
-  type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  ws-opts:
-    headers:
-      Host: senflarelink-node-muy1en.pages.dev
-    path: /
-- name: 🇹🇼 🇨🇳 台湾 | TWN 3
-  password: 3dffebd8-311a-4838-8e9b-55f887a044d8
-  port: 12344
-  server: see.dongliyun.click
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: 🇹🇼 🇨🇳 台湾 | TWN
+  port: 11371
+  server: 136.176.200.6
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  type: anytls
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇹🇼 🇨🇳 台湾 | TWN #1'
+  network: tcp
+  port: 11371
+  server: 136.176.200.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
