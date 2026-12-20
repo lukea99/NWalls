@@ -34,3 +34,13 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
+- alpn:
+  - h2
+  - http/1.1
+  name: 🇹🇼 🇨🇳 台湾 | TWN
+  password: 06def026-5c0e-4161-b983-54c1d700964b
+  port: 27456
+  server: taiji.lol
+  skip-cert-verify: true
+  type: anytls
+  udp: true
