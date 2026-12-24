@@ -47,16 +47,13 @@ proxies:
   port: 19999
   server: 64.204.147.234
   type: ss
-- client-fingerprint: chrome
-  name: 🇩🇪DE_3|1.7MB/s
-  network: tcp
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 8
@@ -68,12 +65,30 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #10'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.177.109.35
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 12
+  port: 1270
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #12'
+  network: tcp
+  port: 1270
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - cipher: chacha20-ietf-poly1305
   name: '🇩🇪 德国 | DEU #1'
   password: xncV7u7I9d4RH22tGv_cisjitXez8003
@@ -105,22 +120,17 @@ proxies:
     headers:
       Host: djdjdj-7wo.pages.dev
     path: /?ed=2560
+- cipher: aes-256-gcm
+  name: '🇩🇪 德国 | DEU #10'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.177.109.35
+  type: ss
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 11
   port: 1270
   server: 64.204.147.89
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 12
-  port: 1270
-  server: 64.204.147.161
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -158,15 +168,6 @@ proxies:
   network: tcp
   port: 1270
   server: 64.204.147.89
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #12'
-  network: tcp
-  port: 1270
-  server: 64.204.147.161
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

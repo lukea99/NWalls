@@ -1,4 +1,12 @@
 proxies:
+- name: 🇩🇪250440 | ⚡️Telegram = t.me/S...
+  password: f50c6965-df53-46fb-8015-bb7633af6835
+  port: 57733
+  server: 45.132.245.195
+  skip-cert-verify: true
+  sni: qq.edgeo.site
+  tls: false
+  type: hysteria2
 - cipher: aes-256-gcm
   name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -47,16 +55,13 @@ proxies:
   port: 19999
   server: 64.204.147.234
   type: ss
-- client-fingerprint: chrome
-  name: 🇩🇪DE_3|1.7MB/s
-  network: tcp
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 8
@@ -68,12 +73,87 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #10'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.177.109.35
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 12
+  port: 1270
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #12'
+  network: tcp
+  port: 1270
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: 🇩🇪DE_9|1.3MB/s
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: de004.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+- name: DE_speednode_0003
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+  fingerprint: cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e
+  name: 🇩🇪DE_14|3.7MB/s
+  network: xhttp
+  port: 443
+  server: vpnosiris-id-2.avngshop.ir
+  servername: office.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7e6a82-a3f0-67dc-d3c6-e1fcb8bb293f
+  xhttp-opts:
+    host: ulvqimer.global.ssl.fastly.net
+    mode: auto
+    path: /
+    sc-max-each-post-bytes: 32768
+    sc-min-posts-interval-ms: 5
+    x-padding-bytes: 32-256
+  xudp: true
+- name: 🇩🇪DE_15|2.9MB/s
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
 - cipher: chacha20-ietf-poly1305
   name: '🇩🇪 德国 | DEU #1'
   password: xncV7u7I9d4RH22tGv_cisjitXez8003
@@ -128,22 +208,17 @@ proxies:
   server: 18.193.83.52
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: '🇩🇪 德国 | DEU #10'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.177.109.35
+  type: ss
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 11
   port: 1270
   server: 64.204.147.89
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 12
-  port: 1270
-  server: 64.204.147.161
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -198,20 +273,3 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #12'
-  network: tcp
-  port: 1270
-  server: 64.204.147.161
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: DE_speednode_0003
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
