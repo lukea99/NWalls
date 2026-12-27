@@ -118,6 +118,14 @@ proxies:
   type: hysteria
   udp: true
   up: 11
+- name: 🇫🇷FR_4|4.1MB/s
+  password: 'null'
+  port: 443
+  server: 82.66.235.221
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - alpn:
   - h3
   auth-str: dongtaiwang.com
