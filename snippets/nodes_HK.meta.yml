@@ -5,3 +5,17 @@ proxies:
   port: 19999
   server: 151.247.44.9
   type: ss
+- client-fingerprint: chrome
+  name: '🇭🇰 香港 | HKG #1'
+  network: ws
+  port: 48826
+  server: 202.85.53.7
+  servername: 202.85.53.7
+  tls: false
+  type: vless
+  udp: true
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  ws-opts:
+    headers:
+      Host: 202.85.53.7
+    path: /?ed=2560
