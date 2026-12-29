@@ -5,6 +5,13 @@ proxies:
   port: 19999
   server: 151.247.44.9
   type: ss
+- name: 🇭🇰HK_1|1.9MB/s
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  skip-cert-verify: true
+  type: socks5
+  username: socks
 - client-fingerprint: chrome
   name: '🇭🇰 香港 | HKG #1'
   network: ws
