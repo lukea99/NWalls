@@ -186,7 +186,7 @@ proxies:
   server: 178.93.212.153
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
+  name: 🏳[www.v2nodes.com] ss-
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.72
@@ -300,13 +300,20 @@ proxies:
   server: 152.233.16.130
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
+  name: '🇩🇪 德国 | DEU #5'
+  password: yb8c8s5gpblyhia7
+  port: 443
+  server: 172.238.113.152
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #3'
   password: YxcLKKJQXxQYojaF
   port: 22
   server: 185.184.128.1
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #3'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 152.233.20.235
@@ -582,6 +589,27 @@ proxies:
   server: 202.50.253.36
   type: ss
 - cipher: aes-256-gcm
+  name: '🇮🇹 意大利 | ITA #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.74
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇮🇹 意大利 | ITA #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.56
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇯🇵 日本 | JPN #2'
+  password: Asd1234567@
+  port: 443
+  server: 43.130.226.85
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
   password: '123456'
   port: 5555
@@ -706,18 +734,6 @@ proxies:
   password: '123456'
   port: 5555
   server: 8.209.249.190
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #22'
-  password: '123456'
-  port: 5555
-  server: 8.216.17.189
   type: ss
 - cipher: aes-256-gcm
   name: 🇱🇰[www.v2nodes.com] ss-LK-1626...
@@ -1001,7 +1017,7 @@ proxies:
   port: 443
   server: 102.37.156.224
   type: ss
-- name: 🇸🇬[www.v2nodes.com] trojan-SG-...
+- name: 🇸🇬[www.v2nodes.com] trojan-SG
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -1015,7 +1031,7 @@ proxies:
     path: /
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
+  name: 🇫🇷[www.v2nodes.com] trojan-FR-...
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -1032,8 +1048,7 @@ proxies:
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: 美国5|@ripaojiedian
-  network: tcp
+- name: 🇺🇸 美国5|@ripaojiedian
   password: fa44af33-4a12-4967-838a-23cbf2c1b21f
   port: 22301
   server: 38.106.19.247
@@ -1054,28 +1069,77 @@ proxies:
     headers:
       Host: zhilegelian444.bpca2026.top
     path: /images
-- name: 台湾2|@ripaojiedian
-  network: ws
-  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: zhilegelian444.bpca2026.top
-    path: '%2Fimages'
-- cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.83
+- cipher: chacha20-ietf-poly1305
+  name: 香港|@ripaojiedian
+  password: '428873705822'
+  port: 30341
+  server: 34.150.88.71
   type: ss
-  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 新加坡|@ripaojiedian
+  password: '428873705822'
+  port: 30341
+  server: 172.104.52.204
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 德国|@ripaojiedian
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: a-3f5364904830.cuivert.ir
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇮🇹 意大利 | ITA 11
+  name: 🇮🇹 意大利 | ITA 5
+  port: 1270
+  server: 185.164.175.80
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: '0'
+  cipher: auto
+  name: 🇮🇹IT_2|2.0MB/s
+  network: tcp
+  port: 11371
+  server: 185.164.175.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '🇮🇹 意大利 | ITA #5'
+  network: tcp
+  port: 1270
+  server: 185.164.175.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇮🇹IT_4|2.7MB/s
+  network: tcp
+  port: 11371
+  server: 202.50.253.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇮🇹IT_5|1.6MB/s
   port: 11371
   server: 202.50.253.78
   servername: xmfhlpy.com
@@ -1086,22 +1150,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇮🇹 意大利 | ITA #10'
-  network: tcp
+  name: 🇮🇹IT_6|3.2MB/s
   port: 11371
   server: 202.50.253.87
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 7
-  port: 1270
-  server: 151.242.31.35
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -1110,7 +1161,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 11
+  name: 🇩🇪 德国 | DEU 8
   port: 1270
   server: 64.204.147.62
   servername: xmfhlpy.com
@@ -1121,7 +1172,25 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #2'
+  name: 🇩🇪 德国 | DEU 11
+  port: 1270
+  server: 151.242.31.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪 德国 | DEU #16'
+  password: yb8c8s5gpblyhia7
+  port: 8443
+  server: 172.238.113.152
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #1'
   network: ws
   port: 80
   server: 47.86.198.75
@@ -1134,84 +1203,46 @@ proxies:
     headers:
       Host: realname.chinatelecomhk.com
     path: /spn.html
-- name: '🇮🇳 印度 | IND #1'
-  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-  port: 55619
-  server: 152.175.12.244
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇯🇵 日本 | JPN #1'
+  network: ws
+  port: 80
+  server: 8.211.163.140
   skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+  tls: false
+  type: vmess
   udp: true
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
 - alterId: 0
   cipher: auto
-  name: 🇮🇹 意大利 | ITA 2
-  port: 1270
-  server: 185.164.175.44
-  servername: xmfhlpy.com
+  name: '🇰🇿 哈萨克斯坦 | KAZ #1'
+  network: ws
+  port: 443
+  server: 89.44.193.52
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.56
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  ws-opts:
+    path: /7788/secret
+- cipher: chacha20-ietf-poly1305
+  name: '🇸🇬 新加坡 | SGP #3'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 13.212.95.128
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.74
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇮🇹 意大利 | ITA 7
-  port: 11371
-  server: 202.50.253.60
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇮🇹 意大利 | ITA 8
-  port: 1270
-  server: 185.164.175.80
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇮🇹 意大利 | ITA 10
-  port: 11371
-  server: 202.50.253.87
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #7'
-  network: tcp
-  port: 1270
-  server: 151.242.31.35
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #11'
+  name: '🇩🇪 德国 | DEU #8'
   network: tcp
   port: 1270
   server: 64.204.147.62
@@ -1220,37 +1251,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇮🇹 意大利 | ITA #2'
+  name: '🇩🇪 德国 | DEU #11'
   network: tcp
   port: 1270
-  server: 185.164.175.44
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇮🇹 意大利 | ITA #7'
-  network: tcp
-  port: 11371
-  server: 202.50.253.60
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇮🇹 意大利 | ITA #8'
-  network: tcp
-  port: 1270
-  server: 185.164.175.80
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇮🇹 意大利 | ITA #11'
-  network: tcp
-  port: 11371
-  server: 202.50.253.78
+  server: 151.242.31.35
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
