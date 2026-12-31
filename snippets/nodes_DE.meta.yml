@@ -23,20 +23,14 @@ proxies:
   tls: true
   type: vless
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- cipher: chacha20-ietf-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
-  password: YxcLKKJQXxQYojaF
-  port: 22
-  server: 185.184.128.1
-  type: ss
 - cipher: 2022-blake3-aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
   password: 2Pq22x4kCwMqUDdYttru2GF2fAO4Rq6BQZcFTl4Fa+4=:CMBMnSP+DiD1uWnX5YetmRLXHuwz5p0vJ5iZTEOjnZM=
   port: 55315
   server: dc.goharirad.sbs
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #3'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 152.233.20.235
@@ -45,8 +39,30 @@ proxies:
   name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 95.177.109.35
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 82.153.62.54
   type: ss
+- cipher: aes-256-gcm
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.180
+  type: ss
+- name: 🇩🇪 德国2|@ripaojiedian
+  network: tcp
+  port: 2080
+  server: 2a01:4f8:1c1b:1635::1
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
 - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
   http-opts:
     headers:
